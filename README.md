@@ -7,3 +7,7 @@ RNA-seq analysis of control and KRAS siRNA samples from eight pancreatic cancer 
 [Source code](analysis/2026-10-04-week4/scripts/) · [Results](analysis/2026-10-04-week4/results/) · [Figures](analysis/2026-10-04-week4/figures/) · [Report PDF](reports/PDAC_KRAS_Week4_2026-10-06.pdf) · [Report DOCX](reports/PDAC_KRAS_Week4_2026-10-06.docx)
 
 [Count preparation](analysis/2026-10-01/README.md) includes the corrected M1 inputs. [Quality checks](analysis/2026-09-22/README.md) and [Galaxy backups](galaxy_backup/README.md) record the read and alignment checks.
+
+## License
+
+Original code and documentation authored by Yichuan Lin are distributed under the [MIT License](LICENSE). Third-party datasets, publications, software, and other third-party contributions retain their respective rights and terms.
